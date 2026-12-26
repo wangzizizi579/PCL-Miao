@@ -1,0 +1,28 @@
+{
+  "Notice": [
+    {
+      "Id": "2026-12-26-server-online",
+      "Title": "服务器公告",
+      "Content": "PCL Miao 现已切换到自建更新源，感谢大家的支持！",
+      "Priority": "normal"
+    },
+    {
+      "Id": "2026-12-26-important",
+      "Title": "重要通知",
+      "Content": "如果启动器无法获取更新，请检查网络或稍后再试。",
+      "Priority": "important"
+    }
+  ],
+  "Update": {
+    "Release": {
+      "VersionCode": 430,
+      "VersionName": "2.99.2.1",
+      "FileName": "PCL_Miao_2.99.2.1.exe",
+      "Url": "https://pcl.example.com/download/PCL_Miao_2.99.2.1.exe",
+      "Sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "Size": 15400000,
+      "Changelog": "1. 修复若干问题\n2. 新增服务器公告支持",
+      "Mandatory": false
+    }
+  }
+}

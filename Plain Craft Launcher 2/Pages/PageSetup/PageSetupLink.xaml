@@ -1,0 +1,43 @@
+<local:MyPageRight
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="clr-namespace:PCL" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+    mc:Ignorable="d" x:Class="PageSetupLink"
+    PanScroll="PanBack">
+    <local:MyScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" x:Name="PanBack">
+        <StackPanel x:Name="PanMain" Margin="25,10">
+            <local:MyCard x:Name="CardStatus" Margin="0,15" Title="陶瓦联机">
+                <StackPanel Margin="25,40,25,20">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" SharedSizeGroup="Name" />
+                            <ColumnDefinition Width="1*" />
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="28" />
+                            <RowDefinition Height="Auto" MinHeight="28" />
+                            <RowDefinition Height="Auto" MinHeight="28" />
+                        </Grid.RowDefinitions>
+                        <TextBlock Grid.Row="0" VerticalAlignment="Center" HorizontalAlignment="Left" Text="客户端版本" Margin="0,0,25,0" />
+                        <TextBlock Grid.Row="0" Grid.Column="1" x:Name="LabVersion" VerticalAlignment="Center" Text="检测中……" />
+                        <TextBlock Grid.Row="1" VerticalAlignment="Center" HorizontalAlignment="Left" Text="运行状态" Margin="0,0,25,0" />
+                        <TextBlock Grid.Row="1" Grid.Column="1" x:Name="LabState" VerticalAlignment="Center" TextWrapping="Wrap" Margin="0,4" Text="未启动" />
+                        <TextBlock Grid.Row="2" VerticalAlignment="Center" HorizontalAlignment="Left" Text="工作目录" Margin="0,0,25,0" />
+                        <TextBlock Grid.Row="2" Grid.Column="1" x:Name="LabFolder" VerticalAlignment="Center" TextWrapping="Wrap" Margin="0,4" Text="读取中……" />
+                    </Grid>
+                    <StackPanel Orientation="Horizontal" Margin="0,18,0,0">
+                        <local:MyButton x:Name="BtnFolder" MinWidth="140" Text="打开工作目录" Padding="13,0" Margin="0,0,20,0" ToolTip="陶瓦联机的可执行文件与运行日志都放在这里" />
+                        <local:MyButton x:Name="BtnLog" MinWidth="140" Text="导出运行日志" Padding="13,0" Margin="0,0,20,0" ToolTip="把陶瓦联机的 application.log 复制到工作目录下，便于排错" />
+                        <local:MyButton x:Name="BtnReset" MinWidth="140" Text="重置联机状态" Padding="13,0" Margin="0,0,20,0" ColorType="Red" ToolTip="让陶瓦联机回到待机状态，可修复卡在连接中的情况" />
+                        <local:MyButton x:Name="BtnRefresh" MinWidth="140" Text="刷新" Padding="13,0" />
+                    </StackPanel>
+                </StackPanel>
+            </local:MyCard>
+            <local:MyCard Margin="0,0,0,15" Title="说明">
+                <StackPanel Margin="25,40,25,20">
+                    <TextBlock TextWrapping="Wrap" LineHeight="22" Text="PCL Miao 内置了陶瓦联机（Terracotta），不需要另外安装 EasyTier 或任何客户端。&#xa;联机页会自行启动陶瓦联机，房主得到 5 位房间码，把房间码发给朋友，对方在联机页输入即可加入。&#xa;临时文件位置可以用下方的「打开工作目录」查看；联机出问题时先点「导出运行日志」，日志在同目录下。" />
+                </StackPanel>
+            </local:MyCard>
+        </StackPanel>
+    </local:MyScrollViewer>
+</local:MyPageRight>
