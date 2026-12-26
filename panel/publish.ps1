@@ -1,4 +1,4 @@
-# PCL Miao 一键发布：上传安装包 → 自动算 SHA-256 → 写版本槽位 → 发布 config.json
+﻿# PCL Miao 一键发布：上传安装包 → 自动算 SHA-256 → 写版本槽位 → 发布 config.json
 # 例： .\publish.ps1 -Exe 'C:\build\PCLMiao-2.99.3.0.exe' -VersionCode 29930 -VersionName '2.99.3.0'
 
 [CmdletBinding()]
